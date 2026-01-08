@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Aorus\\Downloads\\Project04\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FAC087BC-08A4-41A9-97A4-CEAC558A962B}|Project01\\Project01.csproj|C:\\Users\\Aorus\\Downloads\\Project04\\project01\\finish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAC087BC-08A4-41A9-97A4-CEAC558A962B}|Project01\\Project01.csproj|solutionrelative:project01\\finish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAC087BC-08A4-41A9-97A4-CEAC558A962B}|Project01\\Project01.csproj|C:\\Users\\Aorus\\Downloads\\Project04\\project01\\finish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FAC087BC-08A4-41A9-97A4-CEAC558A962B}|Project01\\Project01.csproj|solutionrelative:project01\\finish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAC087BC-08A4-41A9-97A4-CEAC558A962B}|Project01\\Project01.csproj|C:\\Users\\Aorus\\Downloads\\Project04\\project01\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FAC087BC-08A4-41A9-97A4-CEAC558A962B}|Project01\\Project01.csproj|solutionrelative:project01\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAC087BC-08A4-41A9-97A4-CEAC558A962B}|Project01\\Project01.csproj|c:\\users\\aorus\\downloads\\project04\\project01\\receipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAC087BC-08A4-41A9-97A4-CEAC558A962B}|Project01\\Project01.csproj|solutionrelative:project01\\receipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAC087BC-08A4-41A9-97A4-CEAC558A962B}|Project01\\Project01.csproj|c:\\users\\aorus\\downloads\\project04\\project01\\pattaya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FAC087BC-08A4-41A9-97A4-CEAC558A962B}|Project01\\Project01.csproj|solutionrelative:project01\\pattaya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Pattaya.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Aorus\\Downloads\\Project04\\Project01\\Pattaya.cs",
+              "RelativeDocumentMoniker": "Project01\\Pattaya.cs",
+              "ToolTip": "C:\\Users\\Aorus\\Downloads\\Project04\\Project01\\Pattaya.cs [Design]",
+              "RelativeToolTip": "Project01\\Pattaya.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T03:01:33.074Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Receipt.cs",
+              "DocumentMoniker": "C:\\Users\\Aorus\\Downloads\\Project04\\Project01\\Receipt.cs",
+              "RelativeDocumentMoniker": "Project01\\Receipt.cs",
+              "ToolTip": "C:\\Users\\Aorus\\Downloads\\Project04\\Project01\\Receipt.cs",
+              "RelativeToolTip": "Project01\\Receipt.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-09-29T05:18:26.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Finish.cs",
+              "DocumentMoniker": "C:\\Users\\Aorus\\Downloads\\Project04\\Project01\\Finish.cs",
+              "RelativeDocumentMoniker": "Project01\\Finish.cs",
+              "ToolTip": "C:\\Users\\Aorus\\Downloads\\Project04\\Project01\\Finish.cs",
+              "RelativeToolTip": "Project01\\Finish.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAACcAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-09-29T05:18:04.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Finish.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Aorus\\Downloads\\Project04\\Project01\\Finish.cs",
+              "RelativeDocumentMoniker": "Project01\\Finish.cs",
+              "ToolTip": "C:\\Users\\Aorus\\Downloads\\Project04\\Project01\\Finish.cs [Design]",
+              "RelativeToolTip": "Project01\\Finish.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-09-29T05:17:56.035Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Aorus\\Downloads\\Project04\\Project01\\Form1.cs",
+              "RelativeDocumentMoniker": "Project01\\Form1.cs",
+              "ToolTip": "C:\\Users\\Aorus\\Downloads\\Project04\\Project01\\Form1.cs [Design]",
+              "RelativeToolTip": "Project01\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-09-29T05:12:00.906Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
